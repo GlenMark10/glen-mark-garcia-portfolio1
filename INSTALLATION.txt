@@ -1,0 +1,32 @@
+UPDATED CERTIFICATIONS PAGE — INSTALLATION
+
+This package includes 12 unique certificates:
+- 10 DICT-ITU DTC Initiative certificates.
+- 2 Coursera certificates, authorized by Cisco Learning and Certifications.
+
+The first certificate you originally uploaded, Networking Basics, is correctly
+listed under DICT-ITU DTC Initiative. It states that it was offered by the
+DICT-ITU DTC Initiative through the Cisco Networking Academy program.
+
+Coursera certificates:
+- Network Management Approaches — 13 Dec 2026
+  https://coursera.org/verify/LMVPN4HAAXSE
+- Overview of Important Protocols — 07 Dec 2026
+  https://coursera.org/verify/9WRXS967OICQ
+
+INSTALL
+1. Back up C:\laragon\www\modern_portfolio.
+2. Extract this ZIP.
+3. Copy certifications.php into C:\laragon\www\modern_portfolio\.
+4. Copy the included assets folder into the same folder and merge it with
+   your existing assets folder. Do not delete existing files.
+5. Add a Certifications link in includes/header.php beside the other nav links:
+   <a href="certifications.php"
+      class="<?php echo $activePage === 'certifications' ? 'active' : ''; ?>">
+      Certifications
+   </a>
+   Match the markup/classes used by your existing navigation.
+6. Visit http://localhost/modern_portfolio/certifications.php
+
+Each certificate image opens as a larger image. Each card links to its original
+PDF. The Coursera cards also include their verification links.
