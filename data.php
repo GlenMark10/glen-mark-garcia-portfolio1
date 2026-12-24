@@ -14,6 +14,7 @@ $skills = [
 $projects = [
   ['Portfolio website', 'This site, built with PHP, CSS and JavaScript.'],
   ['Word Finder (group project)', 'Online dictionary using the Free Dictionary API.'],
+  ['Routing AI Videos', 'AI videos on routing topics, organized by chapter and by slide.', 'videos.php'],
 ];
 // title, date, group, image, pdf, verify link
 $certs = [
@@ -27,6 +28,7 @@ $certs = [
   ['Data Analytics Essentials','12 Oct 2026','DICT-ITU','assets/images/certificates/Data_Analytics_Essentials.jpg','assets/certificates/Data_Analytics_Essentials.pdf',''],
   ['Industrial Networking Essentials','12 Oct 2026','DICT-ITU','assets/images/certificates/Industrial_Networking_Essentials.jpg','assets/certificates/Industrial_Networking_Essentials.pdf',''],
   ['Networking Devices and Initial Configuration','12 Oct 2026','DICT-ITU','assets/images/certificates/Networking_Devices_and_Initial_Configuration.jpg','assets/certificates/Networking_Devices_and_Initial_Configuration.pdf',''],
+  ['Network Addressing and Basic Troubleshooting','24 Aug 2026','DICT-ITU','assets/images/certificates/Network_Addressing_and_Basic_Troubleshooting.jpg','assets/certificates/Network_Addressing_and_Basic_Troubleshooting.pdf',''],
   ['Network Management Approaches','13 Dec 2026','Coursera','assets/images/certificates/Network_Management_Approaches.jpg','assets/certificates/Network_Management_Approaches.pdf','https://coursera.org/verify/LMVPN4HAAXSE'],
   ['Overview of Important Protocols','07 Dec 2026','Coursera','assets/images/certificates/Overview_of_Important_Protocols.jpg','assets/certificates/Overview_of_Important_Protocols.pdf','https://coursera.org/verify/9WRXS967OICQ'],
   ['Network Architecture Fundamentals','06 Dec 2026','Coursera','assets/images/certificates/Network_Architecture_Fundamentals.jpg','assets/certificates/Network_Architecture_Fundamentals.pdf','https://coursera.org/verify/4FHDY2KRWDTJ'],
